@@ -1,1 +1,48 @@
+:root{
+--cor-primaria:#183C63;
+--cor-segundaria:#3782d2;
+--cor-fundo:#ffffff;
+--cor-texto:#151428;
+--cor-constraste:#f3eef7;
+--cor-botao:#f9f9f9;
 
+--fonte-texto: 'segoe UI', sans-serif;
+}
+
+*{
+transition: backgroud-color 0.8s ease;
+}
+
+.terma.escuro{
+--cor-primaria:#A6CEFE;
+--cor-segundaria:#98caff;
+--cor-fundo:#0f172a;
+--cor-texto: #ffffff
+--cor-constrate:#1e293b;
+--cor-botao:#151428
+}
+
+.tema-escuro p{
+color: var(--cor-texto);
+
+}
+
+.tema-escuro header p {
+color: var (--cor-constrate);
+font-weight:600;
+
+}
+
+.tema-escuro a{
+color: var (--cor-segundaria);
+
+}
+
+.tema-escuro button{
+border: none;
+backgroud-color:var (--cor-botao);
+color:var (--cor-texto);
+
+}
+
+.
